@@ -69,3 +69,7 @@ The log file name of a check is its name with each character outside `[A-Za-z0-9
 `<repo-key>` is the first 16 hex characters of the SHA-256 of the repository root path. Run ids sort by start time. firstlight keeps the newest 20 runs.
 
 Each run has one detached supervisor process. It records the reused passes, starts the other checks, waits on them, enforces timeouts, and writes `events.jsonl`. There is no long-lived daemon. Each check runs in its own process group, so a stop or a timeout reaches every process the check started.
+
+---
+
+[Japanese](README.ja.md)

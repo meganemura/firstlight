@@ -23,3 +23,7 @@ firstlight checks itself. `firstlight.json` in this repository runs `typecheck`,
 ```sh
 node src/cli.ts run
 ```
+
+---
+
+[Japanese](README.ja.md)

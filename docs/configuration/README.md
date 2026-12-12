@@ -118,3 +118,7 @@ next: firstlight init typecheck test check:architecture --write
 - `--json` prints one object: `{"type":"init","file","written","existed","config","left_out","next"}`.
 
 The repository root is `git rev-parse --show-toplevel` from the current directory, or the current directory when that fails. `--cwd DIR` starts from `DIR` instead.
+
+---
+
+[Japanese](README.ja.md)

@@ -75,3 +75,7 @@ Give your agent the [setup-firstlight skill](https://github.com/meganemura/first
 ## License
 
 MIT
+
+---
+
+[Japanese](README.ja.md)

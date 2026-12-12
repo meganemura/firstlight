@@ -252,3 +252,7 @@ node scripts/selector-history.mjs --time 4 --repeat 3
 ```
 
 On that machine, the first Stryker run took 14 minutes, the sample of 40 mutants 31 minutes, and the history replay 37 minutes. `selector-children.mjs` reads `/proc` to find the processes a mutant leaves behind, so it runs on Linux only.
+
+---
+
+[Japanese](README.ja.md)

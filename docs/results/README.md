@@ -183,3 +183,7 @@ In `--json`, the check line gains `tests`, the counts and the file, as soon as a
 ```
 
 The tests file is JSON Lines, one object per finished test: `file`, `line` (the test's line; for node:test, the line in the test file where a failed test threw, and `null` for a passed one), `name`, `status` (`passed`, `failed`, or `skipped`), `duration_ms`, `message`, `rerun`, and `cwd`, the directory the test process ran in, where `file` and `rerun` start from. `jq -s 'sort_by(.duration_ms) | reverse | .[:5]' <file>` lists the five slowest tests. Another test runner can join by appending such lines to the file that `FIRSTLIGHT_TESTS` names, which firstlight sets for every check.
+
+---
+
+[Japanese](README.ja.md)
